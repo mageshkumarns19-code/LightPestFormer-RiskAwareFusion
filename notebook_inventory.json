@@ -1,0 +1,170 @@
+[
+  {
+    "filename": "LightPestFormer_Phase3C_Clean_Manifest_Smoke.ipynb",
+    "source_sha256": "a9df2a3059c8c484f29489eb8365db0fcf279429f5476536151b51902a29e0e0",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase3D_GPU_Smoke.ipynb",
+    "source_sha256": "717348b405212594aaf115fd2e39adaf8a07f2791d978cabb2d6b4e5a6d97b2f",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase3E_Recognition_Gain_Pilot_V2.ipynb",
+    "source_sha256": "eecf5008e7cd7ad4d34e830b06064016a99c31e6c69fa448e6ac4692c361a8ad",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase3_Kaggle.ipynb",
+    "source_sha256": "2189bccab720aeb9b5be082ca07ae7424ac34f3b46dd52dc0ed49db47d9d6d28",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4A2_Duplicate_Triage.ipynb",
+    "source_sha256": "302336ec39384fffd4f36c76cb47049b243eec2d485c927345cdea2a37970b2a",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4A_NearDuplicate_Audit.ipynb",
+    "source_sha256": "f89125b43431cb9cfbd60a882c7d90f2df8b139201b10f289b2d8e5fd803ca9f",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4B1_IP102_Overlap_Audit_V3.ipynb",
+    "source_sha256": "684c6b8ac3042ffa4f071caa45c8402cc19d7545822b4aec4516099b0e5dc5e4",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4B2_Duplicate_Triage.ipynb",
+    "source_sha256": "889af3805b534c6a737ea17759b6589c7b574fe1e9214842edc7cbcb8cb4b5ea",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4B_GroupControlled_Readiness_V2.ipynb",
+    "source_sha256": "e18f62dfb641c6613cc3479d3a9d300f74b44853d65b2e8fccc2d5752a9eb8e6",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4C_Methodology_Readiness_V3.ipynb",
+    "source_sha256": "50c404c8003d196af8078c1db4d1035b99e35f8cc18f90d2dff1cddf6bfe06ec",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4D_GPU_Training_Pilot.ipynb",
+    "source_sha256": "65cc9d31fa70fa75758b16eaeea41fbfc9f606c107a3738403f639a7dab9659b",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4E1_EffNetB2_Seed123.ipynb",
+    "source_sha256": "847ba7bd9b5c99781d469262a425451f6aa7d9557e4f20e6311f962a15e43514",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4E1_EffNetB2_Seed2026.ipynb",
+    "source_sha256": "cc3ae56ed67416bb3afd2a1ed3c5910f3d8d0ce2c5b3962d5f0e627995778800",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4E_Pretrained_EffNetB2_Development.ipynb",
+    "source_sha256": "f714de35de5833ea2ddd2732d7b8c41fdb912956dcab55d1a97794a58eb71591",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4F_ResNet50_Seed123.ipynb",
+    "source_sha256": "506634381db35a8209a592dbee2d8484d6d0cfa7280c5cfcce77cae3e5ee6651",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4F_ResNet50_Seed2026.ipynb",
+    "source_sha256": "764b02e8350c5729c3c9a263426efb7dc60fce32bad2b86675bff10cb9d256c5",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4F_ResNet50_Seed42.ipynb",
+    "source_sha256": "d696b59a547ab06d02756d1d29d1345d5d713b91d6d50f723cf22ddafda28869",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4G2_Adaptive_Fusion_Pilot_V2.ipynb",
+    "source_sha256": "0515eb3826c02a9222d071ba4a81833c9f1f2ae621beb91e2eb62f6876dc4614",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4G_Adaptive_Fusion_Pilot.ipynb",
+    "source_sha256": "953b9eefae0928fe4d7bc282be068e34d9f10bb6c2f7119e85cbffee4f182598",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4H1_GroupSeparated_Development_Assessment.ipynb",
+    "source_sha256": "2d87b5d2f73b4ad3ca81890202ec65886a581635d27fb78de31761478cf03698",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4H2_EffNetB2_Seed123.ipynb",
+    "source_sha256": "8d7a66ffab14ac1f35c179b5c1b8a98b8a15c03105f2fa27c9bd7b2dbbb30afe",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4H2_EffNetB2_Seed2026.ipynb",
+    "source_sha256": "0530cef3452cc85d55331aebe29d0a1e38197b62e2622935212beaca89238843",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4H2_ResNet50_Seed123.ipynb",
+    "source_sha256": "6f5997d7dbae971cc6305e159c46031db7645e03c59a86c9fe70721c3c1b746b",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4H2_ResNet50_Seed2026.ipynb",
+    "source_sha256": "59caff770bee9d86bf835701897eb130571c8cef2941180979e08dca6306837f",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4H2_ResNet50_Seed42.ipynb",
+    "source_sha256": "9194e2d5a324a32314634a1121d076a8d3b0be9aa3fb3d612792f75d08055014",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase4H3_Consolidated_Assessment.ipynb",
+    "source_sha256": "c9738462c9b76a139783c1dbce2c057cc32f31295326f96946c69d179c242828",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; historical code retained. H3 external evidence edition."
+  },
+  {
+    "filename": "LightPestFormer_Phase4I_Methodological_Refinement.ipynb",
+    "source_sha256": "1822fe2155828b4ea6f3b87983016ce3a086e3fcd46760aa03d1f50548d09c57",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  },
+  {
+    "filename": "LightPestFormer_Phase56_Master_Development.ipynb",
+    "source_sha256": "5c09dfa1d300f92270b27783aef4275e7a60e4ad228a8cdb5cc0eab6bbbd8e09",
+    "cleaned_outputs": 0,
+    "note": "Approval defaults reset false; output cleared."
+  }
+]

@@ -1,0 +1,13 @@
+dataset,run_tag,backbone,seed,epochs
+INSECT204,effnetb2_seed42,EfficientNet-B2,42,30
+INSECT204,effnetb2_seed123,EfficientNet-B2,123,30
+INSECT204,effnetb2_seed2026,EfficientNet-B2,2026,30
+INSECT204,resnet50_seed42,ResNet-50,42,30
+INSECT204,resnet50_seed123,ResNet-50,123,30
+INSECT204,resnet50_seed2026,ResNet-50,2026,30
+IP102,effnetb2_seed42,EfficientNet-B2,42,30
+IP102,effnetb2_seed123,EfficientNet-B2,123,30
+IP102,effnetb2_seed2026,EfficientNet-B2,2026,30
+IP102,resnet50_seed42,ResNet-50,42,30
+IP102,resnet50_seed123,ResNet-50,123,30
+IP102,resnet50_seed2026,ResNet-50,2026,30
