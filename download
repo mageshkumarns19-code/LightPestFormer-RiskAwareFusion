@@ -1,0 +1,20 @@
+# Excluded private artifacts and generated cache
+data/
+private_evidence/
+upload/
+*.npz
+*.npy
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.pkl
+*.pickle
+*.csv.gz
+*.zip
+.env
+.env.*
+kaggle.json
+__pycache__/
+.ipynb_checkpoints/
+.venv/
